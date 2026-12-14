@@ -12,9 +12,11 @@
 만약 해당 코드를 실행하게 되면 2가지의 csv 파일이 생성됩니다.
 
 <img width="1392" height="116" alt="image" src="https://github.com/user-attachments/assets/e87cbd1e-159e-46dd-919d-b5fe7d5e1571" />
+
 1. `raw_steamspy.csv`  
    - SteamSpy API에서 받아온 게임 목록 원본 데이터입니다.  
    - API 요청 제한이나 네트워크 오류 등의 이유로 데이터 추출 도중 작업이 끊기는 경우를 대비한 진행 상황 세이브용 파일입니다.
+   
 2. `modified_steam_data.csv`  
    - 수집된 게임 목록에 Steam 공식 리뷰 등급과 상점 상세 메타데이터(예시 : 장르, 카테고리, 지원 언어, OS, 출시일 등)를 결합한 최종 데이터셋입니다.  
    - 분석 노트북의 실제 입력 데이터로 사용됩니다.  
