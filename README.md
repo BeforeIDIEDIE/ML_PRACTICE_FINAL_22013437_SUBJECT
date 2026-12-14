@@ -30,3 +30,10 @@
 
   
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+3. Google Colab 실행 방법
+   먼저 `data`폴더에서 `modified_steam_data.csv`를
+
+   `notebook`폴더에서 `ML_PRACTICE_FINAL_22013437.ipynb`를 다운로드합니다.
+
+   이후 Google Colab에서 노트 업로드 버튼을 누르고 이전에 다운로드하였던  `ML_PRACTICE_FINAL_22013437.ipynb`를 업로드 합니다.
+   <img width="2798" height="496" alt="image" src="https://github.com/user-attachments/assets/caa15729-552a-4927-962a-a917ae58d98b" />
