@@ -42,12 +42,12 @@
    먼저 `data`폴더에서 `modified_steam_data.csv`를
 
    `notebook`폴더에서 `ML_PRACTICE_FINAL_22013437.ipynb`를 다운로드합니다.
-
+<br><br><br>
    이후 Google Colab에서 **노트 업로드** 버튼을 누르고 이전에 다운로드하였던  `ML_PRACTICE_FINAL_22013437.ipynb`를 업로드 합니다.
    <img width="2798" height="496" alt="image" src="https://github.com/user-attachments/assets/caa15729-552a-4927-962a-a917ae58d98b" />
 
    해당 코드를 열었다면 상단 **모두 실행** 버튼을 누릅니다.
-
+<br><br>
    <img width="2790" height="1450" alt="image" src="https://github.com/user-attachments/assets/e0f31f9a-73bf-48e7-8c04-3d233057bad5" />
 
    첫 번째 코드 셀 실행 시 하단에 나타나는 **[파일 선택]** 버튼을 눌러, 이전에 다운로드한 `modified_steam_data.csv` 파일을 업로드합니다.
