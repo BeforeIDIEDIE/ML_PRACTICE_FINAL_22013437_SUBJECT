@@ -8,7 +8,7 @@
 데이터는 해당 레포지토리의 `data` 폴더 내에 있습니다.  
 `data` 폴더는 다음과 같이 구성되어 있습니다.
 <img width="2242" height="500" alt="image" src="https://github.com/user-attachments/assets/97f2b712-69eb-4569-87a9-af3717aeb9b2" />
-<br><br>
+<br><br><br><br><br>
 먼저 `CollectSteamData.py` 코드는 해당 과제물을 위한 데이터를 추출하는 코드입니다.  
 만약 해당 코드를 실행하게 되면 2가지의 csv 파일이 생성됩니다.
 <br>
