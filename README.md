@@ -35,5 +35,10 @@
 
    `notebook`폴더에서 `ML_PRACTICE_FINAL_22013437.ipynb`를 다운로드합니다.
 
-   이후 Google Colab에서 노트 업로드 버튼을 누르고 이전에 다운로드하였던  `ML_PRACTICE_FINAL_22013437.ipynb`를 업로드 합니다.
+   이후 Google Colab에서 <img width="212" height="64" alt="image" src="https://github.com/user-attachments/assets/2c3f82d5-de81-4a2a-8f38-c656211ff533" />버튼을 누르고 이전에 다운로드하였던  `ML_PRACTICE_FINAL_22013437.ipynb`를 업로드 합니다.
    <img width="2798" height="496" alt="image" src="https://github.com/user-attachments/assets/caa15729-552a-4927-962a-a917ae58d98b" />
+
+   해당 코드를 열었다면 상단 <img width="140" height="62" alt="image" src="https://github.com/user-attachments/assets/5a33d76e-8309-462e-845d-06602b5ac890" />을 누릅니다.
+
+   <img width="2790" height="1450" alt="image" src="https://github.com/user-attachments/assets/e0f31f9a-73bf-48e7-8c04-3d233057bad5" />
+
