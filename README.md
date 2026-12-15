@@ -29,8 +29,8 @@
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 <br><br><br>
 2. 분석 코드 파일
-
-
+분석 코드는 해당 레포지토리의 `notebook` 폴더 내에 있습니다.  
+<br><br>
 - `ML_PRACTICE_FINAL_22013437.ipynb` : 분석 전체 코드
   <img width="2248" height="404" alt="image" src="https://github.com/user-attachments/assets/27a8fc32-7360-45c3-9e20-3e3916d6c092" />
 
@@ -51,8 +51,13 @@
 <br><br>
    <img width="2790" height="1450" alt="image" src="https://github.com/user-attachments/assets/e0f31f9a-73bf-48e7-8c04-3d233057bad5" />
 <br><br>
-   첫 번째 코드 셀 실행 시 하단에 나타나는 **[파일 선택]** 버튼을 눌러, 이전에 다운로드한 `modified_steam_data.csv` 파일을 업로드합니다.
+   첫 번째 코드 셀 실행 시 하단에 나타나는 **[파일 선택]** 버튼을 눌러, 이전에 다운로드한 `modified_steam_data.csv` 파일을 업로드합니다.<br>
    <img width="686" height="144" alt="image" src="https://github.com/user-attachments/assets/c67d8e65-ca6a-4f60-a5c1-79080dc43ec4" />
+
+
+
+
+
 
 Colab 환경에서 별도의 `data` 폴더를 만들지 않고, 기본 작업 경로(`/content/`)에 파일을 바로 업로드해야 정상 실행됩니다.
 
